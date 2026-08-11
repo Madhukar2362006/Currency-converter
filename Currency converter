@@ -1,0 +1,42 @@
+
+import java.util.Scanner;
+
+public class CurrencyConverter {
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+
+        System.out.println("===== CURRENCY CONVERTER =====");
+        System.out.println("1. USD to INR");
+        System.out.println("2. INR to USD");
+
+        System.out.print("Enter your choice: ");
+        int choice = sc.nextInt();
+
+        System.out.print("Enter amount: ");
+        double amount = sc.nextDouble();
+
+        double result;
+
+        switch (choice) {
+
+            case 1:
+                // 1 USD = 95.37 INR
+                result = amount * 95.37;
+                System.out.println(amount + " USD = " + result + " INR");
+                break;
+
+            case 2:
+                // 1 INR = 1 / 95.37 USD
+                result = amount / 95.37;
+                System.out.println(amount + " INR = " + result + " USD");
+                break;
+
+            default:
+                System.out.println("Invalid choice.");
+        }
+
+        sc.close();
+    }
+}
+
